@@ -38,7 +38,6 @@
     <li><a href="#原理">原理</a></li>
     <li><a href="#贡献">贡献</a></li>
     <li><a href="#LICENSE">LICENSE</a></li>
-    <li><a href="#联系">联系</a></li>
     <li><a href="#致谢">致谢</a></li>
   </ol>
 </details>
@@ -49,8 +48,6 @@
 本项目能够在QQ中获取当前窥屏用户的信息（目前只支持移动端QQ检测）。
 
 > 截止至2022/11/24 22:30左右，群内获取IP的方法已经被和谐，暂时回退到只支持私聊的版本。
-
-
 
 > 由于本项目性质，使用的人多了之后检测接口随时会失效，且用且珍惜。
 
@@ -113,14 +110,16 @@ pip install nonebot-plugin-repeep
 
 #### XML样式
 
+链接及图片的默认值见 [config.py](nonebot_plugin_repeep/config.py)。
+
 | 名称    | 类型  | 默认值                                                       | 说明            |
 | ------- | ----- | ------------------------------------------------------------ | --------------- |
 | brief   | `str` | `"I Got U"`                                                  | XML卡片简介     |
-| url     | `str` | config.py | XML卡片跳转链接 |
+| url     | `str` | 见配置文件 | XML卡片跳转链接 |
 | title   | `str` | `"谁在窥屏"`                                                 | XML卡片标题     |
 | content | `str` | ``"抓住你了！"``                                             | XML卡片内容     |
 | source  | `str` | `"I Got U"`                                                  | XML来源信息     |
-| image   | `str` | config.py | XML图片         |
+| image   | `str` | 见配置文件 | XML图片         |
 
 # 用法
 
@@ -163,12 +162,6 @@ CSRF原理参考：https://cloud.tencent.com/developer/article/1933686
 # LICENSE
 
 本项目采用 GPL 3.0 协议。更多信息请查看 `LICENSE`。
-
-# 联系
-
-
-项目地址：https://github.com/p0ise/nonebot-plugin-repeep
-
 
 # 致谢
 
